@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 — 2026-12-05
+
+- The skill description now opens with the question it answers, so it reads well in the `/` menu.
+
 ## 0.2.1 — 2026-12-05
 
 - `adr_check.py --drift` counts from the commit that last wrote the record (narrowed by `last_verified` or

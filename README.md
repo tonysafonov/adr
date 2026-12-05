@@ -14,7 +14,7 @@ lifting 50 of them into one-screen records is what made deleting the rest safe. 
 nobody, human or agent, opened the records unless they already knew to look. The hook fixes that part.
 This skill does the records and the hook; the cleanup is a separate job.
 
-**Status: early (0.2.1).** Used on one production monorepo (72 records, checked on every commit since). The
+**Status: early (0.2.2).** Used on one production monorepo (72 records, checked on every commit since). The
 scripts are tested; the `/adr #PR` harvest loop is still being tuned on real PRs. Issues welcome.
 
 ## Install

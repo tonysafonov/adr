@@ -1,6 +1,6 @@
 {
   "name": "adr",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Architecture decision records that agents actually see: harvested from the Claude Code sessions, diff and PR where a decision was made, tied to code through applies_to, and surfaced by a hook whenever an agent reads a covered file.",
   "author": {
     "name": "Anton Safonov",
