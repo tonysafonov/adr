@@ -26,7 +26,11 @@ claude plugin marketplace add tonysafonov/skills
 claude plugin install adr@tonysafonov
 ```
 
-The plugin brings the skill and the hook. The hook is silent in repos without an ADR folder.
+The plugin brings the skill and the hook. The hook is silent in repos without an ADR folder. Run `/adr:adr`,
+or ask in plain words ("record this decision", "why is this code like this?").
+
+**Updates:** Claude Code starts third-party marketplaces with auto-update off. Turn it on in `/plugin` →
+Marketplaces → tonysafonov → Enable auto-update, or update by hand with `claude plugin update adr@tonysafonov`.
 
 **Any agent that reads `SKILL.md`** (Codex, Cursor, others): copy `skills/adr/` into the agent's skills
 folder. Records, the index and `adr_check.py` work anywhere. Two parts are Claude Code only: the hook
@@ -125,6 +129,8 @@ one.
 Session transcripts hold whatever went into them: pasted emails, tokens, personal details. The digest
 is for the agent to read during `/adr`; records paraphrase and cite PRs and commits, never transcript
 text. In a public repo the skill shows you every new record before the commit.
+
+Part of [tonysafonov/skills](https://github.com/tonysafonov/skills): agent skills that measure before they claim.
 
 ## License
 
