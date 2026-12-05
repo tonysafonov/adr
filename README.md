@@ -38,7 +38,8 @@ The scripts need Python 3.10+ and nothing else. `gh` is optional (PR bodies and 
 
 ## How it works
 
-**`/adr [#PR | branch]`** — one command; what it does depends on the repo.
+**`/adr [#PR | branch]`** — one command; what it does depends on the repo. Installed as a plugin, Claude Code
+namespaces it as `/adr:adr`; asking in plain words ("record this decision", "why is this code like this") works too.
 
 - **No ADR folder yet:** creates one with an index, adds a line to `CLAUDE.md`, and offers a backfill:
   read-only agents find the decisions buried in old plans, specs and past sessions, you pick from the
