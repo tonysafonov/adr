@@ -1,0 +1,17 @@
+{
+  "description": "Adds a short note to the agent's context when it reads or edits a file that an architecture decision record covers.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Read|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/adr/scripts/adr_note.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
